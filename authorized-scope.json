@@ -1,0 +1,17 @@
+{
+  "networks": ["10.0.1.0/24"],
+  "hosts": ["10.0.2.50"],
+  "excludedHosts": ["10.0.1.1"],
+  "allowedActions": [
+    "scan",
+    "enumerate",
+    "vulnerability-scan",
+    "exploit-low-risk",
+    "exploit-medium-risk"
+  ],
+  "restrictions": {
+    "noDestructiveTests": true,
+    "noDOS": true,
+    "businessHoursOnly": false
+  }
+}

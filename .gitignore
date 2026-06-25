@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.agent-inspect/
+pentest-report-*.md
+coverage/
+.DS_Store
+
+# User-requested ignores
+.cursor/
+GUIDE_DRIVEN_PROJECT_SKILL.md
